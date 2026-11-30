@@ -1,0 +1,1 @@
+@tailwind base;@tailwind components;@tailwind utilities;body { font-family: 'Plus Jakarta Sans', sans-serif; } ::-webkit-scrollbar { width: 8px; } ::-webkit-scrollbar-track { background: #080a10; } ::-webkit-scrollbar-thumb { background: #1e293b; border-radius: 4px; } ::-webkit-scrollbar-thumb:hover { background: #334155; }
