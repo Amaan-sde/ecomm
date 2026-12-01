@@ -2,4 +2,4 @@
 
 Full-stack responsive web application
 
-Built and deployed using [GenWeb AI](http://3.110.221.10:5173).
+Built and deployed using code2cloud.online
